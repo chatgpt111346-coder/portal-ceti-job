@@ -965,7 +965,7 @@ def admin_avisos():
             if not alvos:
                 erro = "Turma inválida."
             else:
-                agora = datetime.now().strftime("%d/%m/%Y %H:%M")
+                agora = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%d/%m/%Y %H:%M")
                 conn = conectar()
                 cursor = conn.cursor()
                 for alvo in alvos:
@@ -1091,7 +1091,7 @@ def publicar_avisos(texto, turmas_escolhidas, autor):
     if not alvos:
         return "Turma inválida."
 
-    agora = datetime.now().strftime("%d/%m/%Y %H:%M")
+    agora = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%d/%m/%Y %H:%M")
     conn = conectar()
     cursor = conn.cursor()
     for alvo in alvos:
