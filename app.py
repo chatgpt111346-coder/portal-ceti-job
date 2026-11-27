@@ -111,7 +111,7 @@ eventos_fixos = {
     8: {10: "5º Miniteste", 15: "Sábado Letivo", 22: "Reposição", 31: "2º Simulado ENEM+"},
     9: {4: "NM3 (2º Tri)", 7: "Feriado", 8: "Início 3º Tri", 14: "6º Miniteste / Conselho", 19: "Reposição"},
     10: {2: "NM1 (3º Tri)", 5: "7º Miniteste", 12: "Feriado", 15: "Feriado", 19: "Feriado", 24: "Reposição", 26: "3º Simulado ENEM+", 30: "Feriado"},
-    11: {1: "ENEM 2026", 2: "Feriado", 6: "NM2 (3º Tri)", 14: "Reposição", 16: "8º Miniteste", 20: "Feriado"},
+    11: {2: "Feriado", 6: "NM2 (3º Tri)", 14: "Reposição", 16: "8º Miniteste", 20: "Feriado"},
     12: {4: "3º Simulado", 11: "NM3 (3º Tri)", 14: "Recuperação Paralela", 16: "Término Ano Letivo", 18: "Recuperação Final", 21: "Provas Finais", 23: "Férias"}
 }
 eventos_privados = {}
